@@ -21,10 +21,27 @@ Connecting StreamerUtils to your Twitch account requires four pieces of informat
 * Click **Create**
 * Copy the **Client ID** – you will need it later
 
+---
+
+## Alternatively...
+
+* You can actually just go to [Twitch](https://www.twitch.tv/) directly
+* Create a normal account like you'd do any other day
+* And use that account's credentials to login at the next step
+
+# **Do not** that with this setup, from my experience:
+* You have to do `/mod {bot_account_name}` in your Twitch chat
+* And in the next step, when generating the token, you'll have to enable the following permissions:
+| Permission | Description |
+|------------|-------------|
+| chat:read | View live Stream Chat and Rooms messages |
+| chat:edit | Send live Stream Chat and Rooms messages |
+| moderator:read:followers | Read the list of followers in channels where you are a moderator. |
+
 ### 2. Generate an OAuth Token
 
-Use the official Twitch Chat OAuth Password Generator:  
-[https://twitchapps.com/tmi/](https://twitchapps.com/tmi/)
+Use this token generator made by [swiftypiffy](https://x.com/swiftyspiffy):  
+[https://twitchtokengenerator.com/](https://twitchtokengenerator.com/) - it's what I used as well.
 
 * Log in with your **bot** account (not your main streamer account unless they are the same)
 * Authorise

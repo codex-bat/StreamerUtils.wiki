@@ -1,6 +1,6 @@
 # Welcome to the StreamerUtils Wiki
 
-**StreamerUtils** is a server‑side Fabric mod that enhances Minecraft chat for streamers and their communities. This wiki provides detailed guides and references beyond the [README](https://github.com/codex-bat/StreamerUtils/blob/main/README.md).
+**StreamerUtils** is a server‑side Fabric mod that enhances Minecraft chat for streamers and their communities. This wiki provides detailed guides and references beyond the [README](https://github.com/codex-bat/StreamerUtils/blob/master/README.md).
 
 ---
 

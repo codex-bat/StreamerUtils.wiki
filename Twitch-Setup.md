@@ -46,6 +46,7 @@ Use this token generator made by [swiftypiffy](https://x.com/swiftyspiffy):
 * Log in with your **bot** account (not your main streamer account unless they are the same)
 * Authorise
 * Copy the token (it starts with `oauth:` – **keep it secret!**)
+* And if you didn't use the [developer portal](https://dev.twitch.tv/console/apps) in the previous step, [the site](https://twitchtokengenerator.com/) helpfully shows it to you, so just copy the `Client ID` from there.
 
 ### 3. Set Up In‑Game
 

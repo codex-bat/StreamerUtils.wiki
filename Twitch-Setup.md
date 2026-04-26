@@ -2,7 +2,7 @@
 
 Connecting StreamerUtils to your Twitch account requires four pieces of information:
 
-1. **Channel name** – your Twitch username (e.g. `codexbat`)
+1. **Channel name** – your Twitch username (e.g. `codex_bat`)
 2. **Bot username** – a separate Twitch account that reads chat (can be the same as your channel, but a dedicated bot is safer)
 3. **OAuth token** – an access token for the bot account
 4. **Client ID** – a Twitch application Client ID
@@ -38,7 +38,7 @@ Run **one** command to store all credentials:
 
 Example:
 
-`/su twitch setup codexbat codexbot oauth:abcdef123456 1234567890abcdef`
+`/su twitch setup codex_bat codexbot oauth:abcdef123456 1234567890abcdef`
 
 If you ever need to update a single value, use:
 

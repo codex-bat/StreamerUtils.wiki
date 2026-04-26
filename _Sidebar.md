@@ -1,4 +1,4 @@
-<p align="center">
+<p align="right">
   <img src="https://cdn.modrinth.com/data/cached_images/529895d205d8a771bf9c9ca4e6658dfe6da6b0e1.png" width="120" alt="StreamerUtils logo"><br>
   <strong>StreamerUtils</strong><br>
   <sub>Enhancing Minecraft chat for streamers</sub>

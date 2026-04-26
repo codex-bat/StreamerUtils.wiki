@@ -77,9 +77,3 @@ Check your current config with `/su twitch status`.
 * If you reset your config with `/su twitch reset`, the credentials are deleted from the server.
 * The bot account must have a **verified email** and be able to join chat (often requires to be a moderator too).
 * The mod only listens for `!highlight` and `!firework` (and similar) commands in your chat – no other messages are processed.
-
----
-
-## Need Help?
-
-Join our [Discord](https://codexbat.dev/discord) or open a [GitHub issue](https://github.com/codex-bat/StreamerUtils/issues).

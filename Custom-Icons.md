@@ -44,11 +44,12 @@ Server owners and artists can add **new icons** by creating and distributing a c
 | ID | Glyph | Label |
 | -- | ----- | ----- |
 | `none` | (empty) | No Icon |
-| `youtube` | | YouTube |
-| `twitch` | | Twitch |
-| `kick` | | Kick |
-| `heart` | | Heart |
-| `crown` | | Crown |
+| `live` | "\uE000\uE001" | Live Icon, automatically assigned when using the `/su stream start` command. |
+| `youtube` | "\uE008" | YouTube |
+| `twitch` | "\uE009" | Twitch |
+| `kick` | "\uE00A" | Kick |
+| `heart` | "\uE002" | Heart |
+| `crown` | "\uE003" | Crown |
 
 ---
 

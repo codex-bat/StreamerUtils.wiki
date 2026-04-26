@@ -1,6 +1,5 @@
 ### 📄 **Configuration.md**
 
-```markdown
 # Server Configuration
 
 StreamerUtils stores its settings in `config/streamerutils.json`.  

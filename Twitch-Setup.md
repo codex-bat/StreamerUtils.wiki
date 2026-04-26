@@ -27,9 +27,11 @@ Connecting StreamerUtils to your Twitch account requires four pieces of informat
 * Create a normal account like you'd do any other day
 * And use that account's credentials to login at the next step
 
-# *Do note* that with this setup, from my experience:
+**Do note** that with this setup, *from my experience*:
+
 * You have to do `/mod {bot_account_name}` in your Twitch chat
 * And in the next step, when generating the token, you'll have to enable the following permissions:
+
 | Permission | Description |
 |------------|-------------|
 | chat:read | View live Stream Chat and Rooms messages |

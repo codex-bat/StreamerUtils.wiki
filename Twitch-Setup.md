@@ -21,8 +21,6 @@ Connecting StreamerUtils to your Twitch account requires four pieces of informat
 * Click **Create**
 * Copy the **Client ID** – you will need it later
 
----
-
 ## Alternatively...
 
 * You can actually just go to [Twitch](https://www.twitch.tv/) directly
